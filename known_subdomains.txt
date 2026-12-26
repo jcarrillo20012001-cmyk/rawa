@@ -1,4 +1,4 @@
 # Subdominios conocidos con 'rawayana'
 # Un subdominio por línea
 preventa-rawayana27.ticketmundo.com.ve
-# rawayana2027.ticketmundo.com.ve
+rawayana2027.ticketmundo.com.ve
