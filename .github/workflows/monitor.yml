@@ -36,7 +36,7 @@ jobs:
           SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           EMAIL_RECIPIENTS: ${{ secrets.EMAIL_RECIPIENTS }}
-        run: python monitor_subdominios.py
+        run: python rawayana.py
 
       - name: Commitear línea base actualizada
         run: |
